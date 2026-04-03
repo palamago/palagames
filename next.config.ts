@@ -1,7 +1,10 @@
 import type { NextConfig } from "next";
 
+const basePath = process.env.BASE_PATH?.trim() || "";
+
 const nextConfig: NextConfig = {
-  /* config options here */
+  output: "export",
+  ...(basePath ? { basePath } : {}),
 };
 
 export default nextConfig;
