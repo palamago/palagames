@@ -26,13 +26,19 @@ export default function Home() {
               Entrar al juego
             </Link>
           </article>
-          <article className="rounded-2xl border border-slate-800 bg-slate-900/50 p-6">
-            <p className="text-xs uppercase tracking-[0.2em] text-slate-400">Próximamente</p>
-            <h2 className="mt-2 text-2xl font-bold">Nuevos minijuegos</h2>
+          <article className="rounded-2xl border border-emerald-700/55 bg-green-950/60 p-6 shadow-lg shadow-emerald-900/30">
+            <p className="text-xs uppercase tracking-[0.2em] text-emerald-400">Juego #2</p>
+            <h2 className="mt-2 text-2xl font-bold">Pixel Dash</h2>
             <p className="mt-3 text-slate-300">
-              La plataforma está preparada para agregar más juegos y mecánicas en próximas
-              iteraciones.
+              Plataformas tipo Mario: salta pozos y pinchos, evita enemigos y recorre metros hasta la
+              bandera. Personajes sprite pixel art gratuitos CraftPix — elige uno de tres héroes.
             </p>
+            <Link
+              href="/games/platform-dash"
+              className="mt-6 inline-flex rounded-lg bg-emerald-400 px-4 py-2 font-semibold text-green-950 transition hover:bg-emerald-300"
+            >
+              Jugar Pixel Dash
+            </Link>
           </article>
         </section>
       </div>

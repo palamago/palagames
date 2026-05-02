@@ -47,3 +47,28 @@ body {
 .float-notice {
   animation: floatUpFade 2.6s ease-out forwards;
 }
+
+/* Pixel Dash: preview en selección — tira Idle 4 frames CraftPix (~32 px / frame). */
+@keyframes platformdash-hero-idle {
+  0%,
+  22% {
+    background-position-x: 0;
+    background-position-y: 0;
+  }
+  25%,
+  47% {
+    background-position-x: calc(-1 * var(--pd-fw, 416px));
+  }
+  50%,
+  72% {
+    background-position-x: calc(-2 * var(--pd-fw, 416px));
+  }
+  75%,
+  100% {
+    background-position-x: calc(-3 * var(--pd-fw, 416px));
+  }
+}
+
+.platformdash-hero-idle {
+  animation: platformdash-hero-idle 0.88s linear infinite;
+}
